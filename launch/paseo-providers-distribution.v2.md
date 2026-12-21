@@ -15,7 +15,7 @@ Validators, collators and RPC nodes per provider. Node counts only.
 | DPSTK | 0 | 3 | 0 | 3 |
 | DWELLIR | 0 | 3 | 2 | 5 |
 | EXTRACOIN | 0 | 3 | 0 | 3 |
-| FARADAY | 1 | 3 | 0 | 4 |
+| FARADAY | 1 | 4 | 0 | 5 |
 | GATOTECH | 0 | 3 | 1 | 4 |
 | LUCKYFRIDAY.IO | 0 | 2 | 0 | 2 |
 | INTERWEB | 0 | 2 | 2 | 4 |
@@ -31,13 +31,13 @@ Validators, collators and RPC nodes per provider. Node counts only.
 | TURBOFLAKES.IO | 1 | 2 | 2 | 5 |
 | VALIDORANGE | 0 | 3 | 0 | 3 |
 | ROTKO | 0 | 2 | 1 | 3 |
-| TOTAL | 6 | 59 | 12 | 77 |
+| TOTAL | 6 | 60 | 12 | 78 |
 
 ## Paseo Q3 onwards: Validators, collators and RPC providers Details
 
 ## Validators
 
-One line per validator, named as its on-chain identity. 59 validators in total: 59 in the active set. Addresses in Polkadot format.
+The 60 validators listed below are identified by their on-chain names and Polkadot addresses.
 
 ### Bestvalidator
 - BESTVALIDATOR/PAS1 · `16M4ieWHzsboT4WJq1W16UjYgHKHd8mrkxetyU371cSD5tvV`
@@ -71,6 +71,7 @@ One line per validator, named as its on-chain identity. 59 validators in total: 
 - FARADAY · `1jChkUthZcpNvXxNFPBYKsnZ6gPNTpARo4ATdTgMUHEW41f`
 - FARADAY/02 · `14yzXdaM3kHdYo4WtrgSHY7PDBRVBSbW9SkZ8hoM6SRMLfGv`
 - FARADAY/03 · `15JyeB3B2XAkPaKPmgPCEdbyrPpx8w3FJDArt7ed8EtMb3ka`
+- FARADAY/04 · `13gTyggxCXUW1pR9dnnCsramHhzr17C6SX1Kr92Zqxu2GBLS`
 
 ### Gatotech
 - GATOTECH/1 · `14ct38L1AkD3A9bShDNQHx6EVeLf8PVckTrFXFsHZNVTKj1X`
