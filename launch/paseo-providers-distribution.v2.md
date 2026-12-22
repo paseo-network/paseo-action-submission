@@ -167,7 +167,6 @@ One line per collator. Asset Hub and People keep their identities from the previ
 
 ### Relay chain
 - **Dwellir** · `wss://paseo-rpc.n.dwellir.com`
-- **Interweb** · `wss://rpc.interweb-it.com/paseo`
 - **Stakeworld.io** · `wss://rpc-paseo.stakeworld.io`
 - **Turboflakes.io** · `wss://paseo-v2.rpc.turboflakes.io`
 
@@ -177,7 +176,6 @@ One line per collator. Asset Hub and People keep their identities from the previ
 
 ### People
 - **Gatotech** · `wss://people-paseo.gatotech.network`
-- **Interweb** · `wss://rpc.interweb-it.com/people-paseo`
 - **Rotko** · `wss://people-paseo.rotko.net`
 
 ### Bulletin

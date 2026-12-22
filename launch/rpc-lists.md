@@ -4,7 +4,6 @@
 - wss://paseo-v2.rpc.turboflakes.io
 - wss://rpc-paseo.stakeworld.io 
 - wss://paseo-rpc.n.dwellir.com
-- wss://rpc.interweb-it.com/paseo
 
 ## Assethub
 
@@ -12,7 +11,6 @@
 - wss://sys.turboflakes.io/asset-hub-paseo
 
 ## People 
-- wss://rpc.interweb-it.com/people-paseo
 - wss://people-paseo.gatotech.network
 - wss://people-paseo.rotko.net
 
